@@ -1,0 +1,831 @@
+{
+  "url": "https://br.shein.com/",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:43:44.491Z",
+  "testingEndDate": "2026-06-10T01:43:44.491Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 0,
+    "serious": 11,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "advanced/text-contrast",
+      "count": 11,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:43:44.491Z",
+    "endDate": "2026-06-10T01:43:44.491Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"R$88,73\"] > .bff-price-container__top > .product-item__camecase-wrap.prices-info__sale-price > .fs-16.product-item__camecase-price[aria-hidden=\"true\"] > .product-item__price-decimal"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast between 3.59:1 and 3.72:1 (text color: #f93a00, background colors: #ffffb5 / #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"product-item__price-decimal\">,73</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "e0bf2901c450bbfd55ee386db9a5582a0a2abd2f45f30c13d6ca3aeb4ad40cc8",
+        "afe1e713ed6d4aa41268e6f150eea3f6fd61ecc06b2900e96eb5996bf90ab2cc"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.59,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffb5",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgMultiBg"
+            },
+            "message": "Element has insufficient color contrast between 3.59:1 and 3.72:1 (text color: #f93a00, background colors: #ffffb5 / #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"0-76424980\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_promo_primary, #F93A00);\">Oferta Relâmpago</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "53f200495554167d023b21b8dadc391cf7e2a266ef2596ce71f38bd2c29b1e4c",
+        "f22a5dd86b3bc2b7d7b665d46ac11e5b33eb8b23872afbcdc4866b530c3cf82d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"R$38,95\"] > .bff-price-container__top > .product-item__camecase-wrap.prices-info__sale-price > .fs-16.product-item__camecase-price[aria-hidden=\"true\"] > .product-item__price-decimal"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"product-item__price-decimal\">,95</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "c7a1de633461376c84fd25654aa4144b9ef7ba011f15888e8e251a1af925c3a1",
+        "e42520488a742345a749b707eddb5993bfe3b16eefc9b0e402cb8730dc2302b1"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"1-38813930\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_promo_primary, #F93A00);\">70% OFF</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "58a65fea0b42db46e33c278ee04aca8d822f64dd4316eb1fd580cc79b5719136",
+        "a23e3c32719eaac03df6c1316a6933ad28061907a6797112015fe2957cabb6b1"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"R$11,95\"] > .bff-price-container__top > .product-item__camecase-wrap.prices-info__sale-price > .fs-16.product-item__camecase-price[aria-hidden=\"true\"] > .product-item__price-decimal"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"product-item__price-decimal\">,95</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "cb0e1bfa43b438eda4276bd727dbf6d751a84504330badb573e149846ddb4333",
+        "20827543e8b03861f156dea30c9691e612e21f9b3b5fa3e2fc77ec73c2663b72"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"2-39734909\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_promo_primary, #F93A00);\">52% OFF</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "7f58684726b62552871f770ab951cf0fd47d9d115829fe26decf93b2b5784125",
+        "e7943181cd0af7a010abcd8d2fe65a367a31892c0965d79ab6d4396cf42cb9ef"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"0-360821393\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_home_trend, #9462FF);\">#Jaqueta clássica</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "3bc7ed58e4356f008085879d70ec5683c4b98ee3812388c21384698ddd682fe8",
+        "e37b34355aace9da9991c6cf7370e39a4271eb8922e82d12dfd629720b956d8c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.85,
+              "contrastMax": 3.85,
+              "textColorDark": "#9462ff",
+              "textColorLight": "#9462ff",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"R$115,60\"] > .bff-price-container__top > .product-item__camecase-wrap.prices-info__sale-price > .fs-16.product-item__camecase-price[aria-hidden=\"true\"] > .product-item__price-decimal"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"product-item__price-decimal\">,60</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ec4e983b62611380aee099505e24a5604979a52603dd87b2acf888657dbcbfb7",
+        "b3fad716ba44671c02ca77ad35d085abf0dc627449ef8a4b727c236d92c26ff3"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"1-447492165\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_home_trend, #9462FF);\">#Vestido Amarelo</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ac143c30361a4907d1d3643a5a46aa56ab106c8150977b1c36ce8f0f7fdcf917",
+        "887d4d80f561d85fc0b28be0b5a4b8fdc32cc56f4310774245e03086c8926224"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.85,
+              "contrastMax": 3.85,
+              "textColorDark": "#9462ff",
+              "textColorLight": "#9462ff",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"R$50,51\"] > .bff-price-container__top > .product-item__camecase-wrap.prices-info__sale-price > .fs-16.product-item__camecase-price[aria-hidden=\"true\"] > .product-item__price-decimal"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"product-item__price-decimal\">,51</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "780801164d607ded238d96d80183a9d2fd9dbf104f9185866bef0cad2ca98372",
+        "b2021f5adee26cce5b4ace7e9d48b5ff0c6457e8c32396ba1aa0d009b0424c56"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.72,
+              "contrastMax": 3.72,
+              "textColorDark": "#f93a00",
+              "textColorLight": "#f93a00",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.72:1 (text color: #f93a00, background color: #ffffff, font size: 16px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[data-expose-id=\"2-215568668\"] > .product-card__bottom-wrapper > .template-container__belttext"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"template-container__belttext\" style=\"color:var(--color_home_trend, #9462FF);\">#Elegância Em Renda</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:43:44.491Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "f62c961af60128581133eee387eacaa42ec8775731c7ab33370b895e90dd0a51",
+        "4bba7c2c7b22c6019ee99fd0c1c28ed397d4c19235be9440f7879c185b43e269"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 16,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.85,
+              "contrastMax": 3.85,
+              "textColorDark": "#9462ff",
+              "textColorLight": "#9462ff",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.85:1 (text color: #9462ff, background color: #ffffff, font size: 16px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://br.shein.com/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Moda feminina | Roupas, Sapatos e Acessórios | SHEIN Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    }
+  ]
+}

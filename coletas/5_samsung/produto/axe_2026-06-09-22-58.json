@@ -1,0 +1,1733 @@
+{
+  "url": "https://shop.samsung.com/br/galaxy-s26/p",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:58:15.722Z",
+  "testingEndDate": "2026-06-10T01:58:15.722Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 2,
+    "serious": 16,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "aria-hidden-focus",
+      "count": 2,
+      "mode": "automated"
+    },
+    {
+      "name": "button-name",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "color-contrast",
+      "count": 10,
+      "mode": "automated"
+    },
+    {
+      "name": "image-alt",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "link-name",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "advanced/heading-markup",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "advanced/text-contrast",
+      "count": 2,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:58:15.722Z",
+    "endDate": "2026-06-10T01:58:15.722Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "aria-hidden-focus",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".vtex-minicart-2-x-openIconContainer"
+      ],
+      "summary": "Fix all of the following:\\n  Focusable content should be disabled or be removed from the DOM",
+      "source": "<div role=\"presentation\" aria-hidden=\"true\" class=\"pa4 pointer vtex-minicart-2-x-openIconContainer\">",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "298e975d0d8282d5f3c09c5226f471c620646dff8bdc51b81d7fbd01f100c579"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "focusable-disabled",
+            "data": null,
+            "impact": "serious",
+            "message": "Focusable content should be disabled or be removed from the DOM",
+            "relatedNodes": [
+              {
+                "html": "<button tabindex=\"0\" class=\"vtex-button bw1 ba f...\" type=\"button\" data-di-id=\"di-id-8598adee-8238f...\" style=\"font-size: 0px;\">",
+                "target": [
+                  ".fw5"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1547.4375,
+                    "y": 124,
+                    "width": 50.0625,
+                    "height": 40
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".fw5"
+          ],
+          "source": "<button tabindex=\"0\" class=\"vtex-button bw1 ba f...\" type=\"button\" data-di-id=\"di-id-8598adee-8238f...\" style=\"font-size: 0px;\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-hidden-focus",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".vtex-minicart-2-x-drawer"
+      ],
+      "summary": "Fix all of the following:\\n  Focusable content should be disabled or be removed from the DOM",
+      "source": "<div aria-hidden=\"true\" class=\"vtex-minicart-2-x-drawer vtex-minicart-2-x-closed  right-0 fixed top-0 bottom-0 bg-base z-999 flex flex-column\" style=\"width: 85%; max-width: 400px; min-width: 280px; pointer-events: none; z-index: 999; transform: translate3d(100%, 0px, 0px);\">",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "6083a9e5f5b26c8738f86668885c423d0e00ef192026b3f4650297c6bac2f38f"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "focusable-disabled",
+            "data": null,
+            "impact": "serious",
+            "message": "Focusable content should be disabled or be removed from the DOM",
+            "relatedNodes": [
+              {
+                "html": "<button class=\"vtex-minicart-2-x-closeIconButton pa4 pointer bg-transparent transparent bn pointer\">",
+                "target": [
+                  ".vtex-minicart-2-x-closeIconButton"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 2265,
+                    "y": 30,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 1905,
+                    "y": 0,
+                    "width": 15,
+                    "height": 889
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-minicart-2-x-closeIconButton"
+          ],
+          "source": "<button class=\"vtex-minicart-2-x-closeIconButton pa4 pointer bg-transparent transparent bn pointer\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "button-name",
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/button-name?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-upArrow"
+      ],
+      "summary": "Fix any of the following:\\n  Element does not have inner text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element does not have an implicit (wrapped) <label>\\n  Element does not have an explicit <label>\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "source": "<button type=\"button\" class=\"samsungmaster-global-pdp-shop-5-x-upArrow absolute\"></button>",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "994395089943a54f1380a4a5eb8b39c46e1595ef7ab777ca7bff1757998ca6cd"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "button-has-visible-text",
+            "data": null,
+            "impact": "critical",
+            "message": "Element does not have inner text that is visible to screen readers",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "impact": "critical",
+            "message": "Element has no title attribute",
+            "relatedNodes": []
+          },
+          {
+            "id": "implicit-label",
+            "data": null,
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>",
+            "relatedNodes": []
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>",
+            "relatedNodes": []
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-buttonText"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45 (foreground color: #ffffff, background color: #2189ff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"samsungmaster-global-pdp-shop-5-x-buttonText samsungmaster-global-pdp-shop-5-x-buttonText tc\">Comprar agora</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ff7808d8b71e8ef0272431fdeab73f0971b4991ea2ab9c5d3725afe01c6d3367"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ffffff",
+              "bgColor": "#2189ff",
+              "contrastRatio": 3.45,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "bold",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.45 (foreground color: #ffffff, background color: #2189ff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<button class=\"vtex-button samsungbr-app-pdp-2-x-addButton  samsungmaster-global-pdp-shop-5-x-addButton\\n        data-omni-buynow\\n        \" id=\"button-buy-product\" data-di-id=\"#button-buy-product\">",
+                "target": [
+                  "#button-buy-product"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1463.5,
+                    "y": 202.4375,
+                    "width": 185,
+                    "height": 40
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 181,
+                    "width": 1905,
+                    "height": 81.875
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "#button-buy-product"
+          ],
+          "source": "<button class=\"vtex-button samsungbr-app-pdp-2-x-addButton  samsungmaster-global-pdp-shop-5-x-addButton\\n        data-omni-buynow\\n        \" id=\"button-buy-product\" data-di-id=\"#button-buy-product\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[aria-current=\"page\"] > .samsungmaster-global-pdp-shop-5-x-breadcrumbItemName.dib"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.23 (foreground color: #8f8f8f, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"samsungmaster-global-pdp-shop-5-x-breadcrumbItemName dib\">Celular Samsung Galaxy S26 5G, 256GB</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "4ffd7030e8aab603c38c89b1050c2347e40f899aac057d91cc24454f5c3d1b09"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8f8f8f",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.23,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.23 (foreground color: #8f8f8f, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-accordionHead > p"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<p>Clique para conferir todos os detalhes</p>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "30de1370da7a3dff6524144f241ff392d7cc636bb4d2d96868d5e6f913cd1f91"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#2189ff",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.45,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div:nth-child(1) > .fw7.samsungbr-store-components-0-x-promotionalFlagsItem.br-pill"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 1.75 (foreground color: #ffffff, background color: #ffb546, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"fw7 br-pill f7 samsungbr-store-components-0-x-promotionalFlagsItem\" style=\"background-color: rgb(255, 181, 70); color: rgb(255, 255, 255); height: 20px;\">Compre &amp; Teste</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "04aae1234ff3af4e59b0b68a911a60ef01cae77660edfa52efb5723ffe5e9dda"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ffffff",
+              "bgColor": "#ffb546",
+              "contrastRatio": 1.75,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "bold",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 1.75 (foreground color: #ffffff, background color: #ffb546, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"fw7 br-pill f7 samsungbr-store-components-0-x-promotionalFlagsItem\" style=\"background-color: rgb(255, 181, 70); color: rgb(255, 255, 255); height: 20px;\">Compre &amp; Teste</div>",
+                "target": [
+                  "div:nth-child(1) > .fw7.samsungbr-store-components-0-x-promotionalFlagsItem.br-pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1248.5,
+                    "y": 455.875,
+                    "width": 99.734375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div:nth-child(1) > .fw7.samsungbr-store-components-0-x-promotionalFlagsItem.br-pill"
+          ],
+          "source": "<div class=\"fw7 br-pill f7 samsungbr-store-components-0-x-promotionalFlagsItem\" style=\"background-color: rgb(255, 181, 70); color: rgb(255, 255, 255); height: 20px;\">Compre &amp; Teste</div>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".items-center.flex > strong"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.23 (foreground color: #8f8f8f, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+      "source": "<strong>Exclusivas Samsung Shop</strong>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "51ab9c58682a1eab4120fbff13c307adba40f6ceb60c1d5b87d304f6c51a5068"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#8f8f8f",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.23,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "bold",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.23 (foreground color: #8f8f8f, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"samsungbr-selectors-0-x-skuSelectorItem data-omni-option\" data-omni=\"shop detail:option selector:modelo_galaxy s26 ultra\">",
+                "target": [
+                  ".samsungbr-selectors-0-x-selectorContainer.samsungbr-selectors-0-x-selectorContainer--model:nth-child(2) > .samsungbr-selectors-0-x-selectorWrapper > .samsungbr-selectors-0-x-skuSelectorItem.data-omni-option:nth-child(1)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1248.5,
+                    "y": 1318.0625,
+                    "width": 354,
+                    "height": 85
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".samsungbr-selectors-0-x-selectorContainer.samsungbr-selectors-0-x-selectorContainer--model:nth-child(2) > .samsungbr-selectors-0-x-selectorWrapper > .samsungbr-selectors-0-x-skuSelectorItem.data-omni-option:nth-child(1)"
+          ],
+          "source": "<div class=\"samsungbr-selectors-0-x-skuSelectorItem data-omni-option\" data-omni=\"shop detail:option selector:modelo_galaxy s26 ultra\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungbr-selectors-0-x-outOfStock"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.06 (foreground color: #f66700, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"samsungbr-selectors-0-x-outOfStock\">Esgotado</div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "8404268f204ca21286625b5335d8fb17ddf4ecc4d76ee0929d8de3070f8ef0aa"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#f66700",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.06,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.06 (foreground color: #f66700, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-linkCorreios"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"//buscacepinter.correios.com.br/app/endereco/index.php?t\" target=\"_blank\" rel=\"noreferrer\" class=\"samsungmaster-global-pdp-shop-5-x-linkCorreios\" data-di-id=\"di-id-afe92248-4483412b\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "9b39c02cf556bc14f87c110a4f430576cafea4bce9e3bef342f6180efefcbaeb"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#2189ff",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.45,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.06 (foreground color: #ffffff, background color: #f66700, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag\">Novo</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "9a369df7e1b5ebd90132753853c066bb57beeafc0c648b16061e29770b0282e7"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ffffff",
+              "bgColor": "#f66700",
+              "contrastRatio": 3.06,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.06 (foreground color: #ffffff, background color: #f66700, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag\">Novo</span>",
+                "target": [
+                  ".samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 269.5,
+                    "y": 2047.0625,
+                    "width": 43.5625,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag"
+          ],
+          "source": "<span class=\"samsungmaster-global-pdp-shop-5-x-galaxyClubOptionFlag\">Novo</span>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-galaxyClubOptionValueName"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+      "source": "<p class=\"samsungmaster-global-pdp-shop-5-x-galaxyClubOptionValueName\">Proteção Completa</p>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ec0d6655924b0e879dc81afdbc2c9171f351e2c85e5c8cb87fa97bd4a2f64ea8"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#2189ff",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.45,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "bold",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".samsungmaster-global-pdp-shop-5-x-productPrice"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<p class=\"samsungmaster-global-pdp-shop-5-x-productPrice samsungmaster-global-pdp-shop-5-x-productPriceModal\">18x de R$&nbsp;66,61 R$&nbsp;1.199,00 à vista</p>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "564f9094526371bcb3a5fd18e19e286663ae40bedd8a4cae569e8ef0b57a99a7"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#2189ff",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.45,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.45 (foreground color: #2189ff, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"vtex-store__template bg-base\">",
+                "target": [
+                  ".vtex-store__template"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1905,
+                    "height": 7677.84375
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 7978
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".vtex-store__template"
+          ],
+          "source": "<div class=\"vtex-store__template bg-base\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "image-alt",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/image-alt?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "img[width=\"76\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element does not have an alt attribute\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute\\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "source": "<img loading=\"lazy\" width=\"76\" height=\"76\" src=\"https://samsungbrshop.vtexassets.com/assets/vtex.file-manager-graphql/images/baf58b41-959d-4733-81d8-32da484ccacf___94c2e541de4a44847d1b96999dd659d6.png\" crossorigin=\"anonymous\">",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "a2cff9e27944df6a871ab4d5a19a67bef04b9ccc688d554349f28705f3e6c66b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "has-alt",
+            "data": null,
+            "impact": "critical",
+            "message": "Element does not have an alt attribute",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "impact": "critical",
+            "message": "Element has no title attribute",
+            "relatedNodes": []
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "link-name",
+      "description": "Ensure links have discernible text",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "a[data-di-id=\"di-id-6ec71726-6586dc59\"]"
+      ],
+      "summary": "Fix all of the following:\\n  Element is in tab order and does not have accessible text\\n\\nFix any of the following:\\n  Element does not have text that is visible to screen readers\\n  aria-label attribute does not exist or is empty\\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\\n  Element has no title attribute",
+      "source": "<a href=\"https://shop.samsung.com/br/samsung-smart-tv-85-crystal-uhd-4k-u8100f/p?skuId=8934\" target=\"_blank\" rel=\"noreferrer\" class=\"w-100 h-100\" data-di-id=\"di-id-6ec71726-6586dc59\">",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "b02597ea203b3192e3abfdc06e034632311010b855d91a1b47637bc5342cb63e"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "has-visible-text",
+            "data": null,
+            "impact": "serious",
+            "message": "Element does not have text that is visible to screen readers",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "impact": "serious",
+            "message": "aria-label attribute does not exist or is empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "impact": "serious",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty",
+            "relatedNodes": []
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "impact": "serious",
+            "message": "Element has no title attribute",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": [
+          {
+            "id": "focusable-no-name",
+            "data": null,
+            "impact": "serious",
+            "message": "Element is in tab order and does not have accessible text",
+            "relatedNodes": []
+          }
+        ]
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/heading-markup",
+      "description": "Ensure each heading is marked up as a heading element or with a heading role",
+      "help": "Headings must use heading markup",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/heading-markup",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        ".t-samsung-sharp-sans.f4.normal:nth-child(3)"
+      ],
+      "summary": "Fix any of the following:\\n  Change the element to a heading or add role=\"heading\" and aria-level (confidence: 79%)",
+      "source": "<span class=\"t-samsung-sharp-sans normal f4\">Seu Galaxy protegido e seu próximo upgrade garantido.</span>",
+      "tags": [
+        "cat.semantics",
+        "wcag2aa",
+        "wcag131",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.1.3",
+        "advanced",
+        "non-deterministic",
+        "AI"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "505f7f17315a3b0184be2859b591f45a4621a5d215f9b6954ec49bcd8cb17293",
+        "e1f9984a342064c8f0681b0f90563446a739db00542dc66df343dec5bef2a6bf"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/heading-markup",
+            "data": {
+              "iou": 0.5525800348505311,
+              "modelConfidence": 0.9292898178100586,
+              "confidencePercentage": 79,
+              "roles": []
+            },
+            "message": "Change the element to a heading or add role=\"heading\" and aria-level (confidence: 79%)",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        ".samsungbr-samsung-tradein-standalone-1-x-bonusTradeinPdpBtn"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45:1 (text color: #2089ff, background color: #ffffff, font size: 12px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"samsungbr-samsung-tradein-standalone-1-x-bonusTradeinPdpBtn\">Descubra quanto seu aparelho pode valer</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "414bc10234d0f301a9a8622a2fc7876e724b072aab6a922d71780246f346d7f4",
+        "02b89307e9aa072c6d3e9832f4e9842f4a6b7d338fa8c8c3a2fa95d75db197c5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.45,
+              "contrastMax": 3.45,
+              "textColorDark": "#2089ff",
+              "textColorLight": "#2089ff",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.45:1 (text color: #2089ff, background color: #ffffff, font size: 12px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        ".samsungbr-samsung-tradein-standalone-1-x-tradeInHowItWorksButton"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.45:1 (text color: #2189ff, background color: #ffffff, font size: 12px, font weight: 700). Expected contrast ratio of 4.5:1",
+      "source": "<button class=\"samsungbr-samsung-tradein-standalone-1-x-tradeInHowItWorksButton data-omni-option\" data-omni=\"shop detail:option selector:troca smart_guide\" data-di-id=\"di-id-14b17c04-41fe261e\">O que é o Troca Smart e como funciona?</button>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:58:15.722Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bf0da491d00b93431e79faf8c90655f388031f68a85019f8a85e82ef2ac43395",
+        "5ae10ab8c1636d51231854474ccd150c56bb8b2a9cad280889e94c065f7093d6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 700,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.45,
+              "contrastMax": 3.45,
+              "textColorDark": "#2189ff",
+              "textColorLight": "#2189ff",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.45:1 (text color: #2189ff, background color: #ffffff, font size: 12px, font weight: 700). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://shop.samsung.com/br/galaxy-s26/p",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Celular Samsung Galaxy S26 5G, 256GB, 12GB, Galaxy AI - Samsung Brasil",
+      "screenshotURL": null,
+      "relatedNodes": []
+    }
+  ]
+}

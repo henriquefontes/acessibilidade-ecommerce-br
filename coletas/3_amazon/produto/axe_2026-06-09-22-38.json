@@ -1,0 +1,1713 @@
+{
+  "url": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:38:19.740Z",
+  "testingEndDate": "2026-06-10T01:38:19.740Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 8,
+    "serious": 18,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "aria-allowed-attr",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "aria-prohibited-attr",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "aria-required-attr",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "aria-required-children",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "aria-required-parent",
+      "count": 5,
+      "mode": "automated"
+    },
+    {
+      "name": "link-in-text-block",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "listitem",
+      "count": 15,
+      "mode": "automated"
+    },
+    {
+      "name": "nested-interactive",
+      "count": 1,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:38:19.740Z",
+    "endDate": "2026-06-10T01:38:19.740Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "aria-allowed-attr",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-allowed-attr?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#twotabsearchtextbox"
+      ],
+      "summary": "Fix all of the following:\\n  ARIA attribute is not allowed: aria-expanded=\"false\"",
+      "source": "<input type=\"text\" id=\"twotabsearchtextbox\" value=\"\" name=\"field-keywords\" autocomplete=\"off\" placeholder=\"Pesquisar Amazon.com...\" class=\"nav-input nav-progre...\" dir=\"auto\" tabindex=\"0\" aria-label=\"Pesquisar Amazon.com...\" role=\"searchbox\" aria-autocomplete=\"list\" aria-expanded=\"false\" ...>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "c8146dc0f459db5e06422b9eb22e1f79b3a9a0707f85bf1a24529c88aa3ba5b7"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "aria-allowed-attr",
+            "data": [
+              "aria-expanded=\"false\""
+            ],
+            "impact": "critical",
+            "message": "ARIA attribute is not allowed: aria-expanded=\"false\"",
+            "relatedNodes": []
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-prohibited-attr",
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-prohibited-attr?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[data-csa-c-id=\"missrv-mqj1dz-ushyfp-7g8fgr\"] > ._cr-ratings-histogram_style_histogram-row-container__Vh7Di.a-size-base"
+      ],
+      "summary": "Fix all of the following:\\n  aria-label attribute cannot be used on a span with no valid role attribute.",
+      "source": "<span aria-label=\"0 por cento das avaliações têm 2 estrelas\" class=\"a-size-base _cr-ratings-histogram_style_histogram-row-container__Vh7Di\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "757e884f83724e8b859c47fc6195e5240ee52ca4dbcd6289f54b622c0efb169d"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [],
+        "none": [
+          {
+            "id": "aria-prohibited-attr",
+            "data": {
+              "role": null,
+              "nodeName": "span",
+              "messageKey": "noRoleSingular",
+              "prohibited": [
+                "aria-label"
+              ]
+            },
+            "impact": "serious",
+            "message": "aria-label attribute cannot be used on a span with no valid role attribute.",
+            "relatedNodes": []
+          }
+        ]
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-attr",
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "help": "Required ARIA attributes must be provided",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".a-text-bold[role=\"heading\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA attribute not present: aria-level",
+      "source": "<span class=\"a-text-bold\" role=\"heading\"> Adicionar plano de seguro ou garantia:\\n                </span>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ec97b34ae01991faafac475416173ce93726fe051494750d58f3bcfe1457324b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-attr",
+            "data": [
+              "aria-level"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA attribute not present: aria-level",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".a-normal[role=\"list\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has children which are not allowed: tbody[tabindex]",
+      "source": "<table class=\"a-normal a-spacing-micro\" role=\"list\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "968757d960939aaa4691255dc46efaeb37d6d5c60f38b32b739cbab4be5f3f83"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-children",
+            "data": {
+              "messageKey": "unallowed",
+              "values": "tbody[tabindex]"
+            },
+            "impact": "critical",
+            "message": "Element has children which are not allowed: tbody[tabindex]",
+            "relatedNodes": [
+              {
+                "html": "<tbody>",
+                "target": [
+                  ".a-normal[role=\"list\"] > tbody"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 978.453125,
+                    "y": 950.953125,
+                    "width": 410.046875,
+                    "height": 224
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 16322
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".a-normal[role=\"list\"] > tbody"
+          ],
+          "source": "<tbody>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".po-brand"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parent role not present: list",
+      "source": "<tr class=\"a-spacing-small po-brand\" role=\"listitem\"> <td class=\"a-span3\" role=\"presentation\">     <span class=\"a-size-base a-text-bold\">Marca</span>   </td> <td class=\"a-span9\" role=\"presentation\">    <span class=\"a-size-base po-break-word\">Apple</span>   </td> </tr>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "945bcd89ee9ab7124516a15fc7674d002124afbae545c1f514d6277b90503f2d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "list"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parent role not present: list",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".po-operating_system"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parent role not present: list",
+      "source": "<tr class=\"a-spacing-small po-operating_system\" role=\"listitem\"> <td class=\"a-span3\" role=\"presentation\">     <span class=\"a-size-base a-text-bold\">Sistema operacional</span>   </td> <td class=\"a-span9\" role=\"presentation\">    <span class=\"a-size-base po-break-word\">iOS</span>   </td> </tr>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "2e12a16f51557239993a1557f48e388d0ae00571d60c216e1fa7bf1c4e8aada1"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "list"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parent role not present: list",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".po-memory_storage_capacity"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parent role not present: list",
+      "source": "<tr class=\"a-spacing-small po-memory_storage_capacity\" role=\"listitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "f8e52ee389e8056142ff3d9ad3ddd2744a74aec89165e373e5e2c493a5a2f1c5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "list"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parent role not present: list",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".po-display\\.size"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parent role not present: list",
+      "source": "<tr class=\"a-spacing-small po-display.size\" role=\"listitem\"> <td class=\"a-span3\" role=\"presentation\">     <span class=\"a-size-base a-text-bold\">Tamanho da tela</span>   </td> <td class=\"a-span9\" role=\"presentation\">    <span class=\"a-size-base po-break-word\">6,1 Polegadas</span>   </td> </tr>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "1ea1866b95bf5c3d13712cbfd78889f024b7a31e57d76907a6cc8969117ea012"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "list"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parent role not present: list",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".po-model_name"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parent role not present: list",
+      "source": "<tr class=\"a-spacing-small po-model_name\" role=\"listitem\"> <td class=\"a-span3\" role=\"presentation\">     <span class=\"a-size-base a-text-bold\">Nome do modelo</span>   </td> <td class=\"a-span9\" role=\"presentation\">    <span class=\"a-size-base po-break-word\">iPhone 16</span>   </td> </tr>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "92b9a1647a2b6f871809df452ab2b2205ca16ae7b3c5909f1ac505e0b5e2baa5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "list"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parent role not present: list",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "link-in-text-block",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-in-text-block?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nav_first.nav_last > .nav_a"
+      ],
+      "summary": "Fix any of the following:\\n  The link has insufficient color contrast of 2.09:1 with the surrounding text. (Minimum contrast is 3:1, link text: #dddddd, surrounding text: #999999)\\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+      "source": "<a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "0e3d8e91261b44d61c763a88b61cc9ba7796a3f75b46ac6778989194c9efb693"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "link-in-text-block",
+            "data": {
+              "messageKey": "fgContrast",
+              "contrastRatio": 2.09,
+              "requiredContrastRatio": 3,
+              "nodeColor": "#dddddd",
+              "parentColor": "#999999"
+            },
+            "impact": "serious",
+            "message": "The link has insufficient color contrast of 2.09:1 with the surrounding text. (Minimum contrast is 3:1, link text: #dddddd, surrounding text: #999999)",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>",
+                "target": [
+                  ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 618.453125,
+                    "y": 16136.34375,
+                    "width": 694.09375,
+                    "height": 18
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 16322
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "link-in-text-block-style",
+            "data": null,
+            "impact": "serious",
+            "message": "The link has no styling (such as underline) to distinguish it from the surrounding text",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>",
+                "target": [
+                  ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 618.453125,
+                    "y": 16136.34375,
+                    "width": 694.09375,
+                    "height": 18
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 16322
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+          ],
+          "source": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>"
+        },
+        {
+          "selector": [
+            ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+          ],
+          "source": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"fkvxju-k14435-cvizg-yoyb9y\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"0\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"fkvxju-k14435-cvizg-...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "5d12047210cfa3ab88c79bb7ec605a025cc8c897aa939bdce3580a73777cd1bb"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"k60s5g-uzcsf9-vicjhm-gwbtdn\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"1\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"k60s5g-uzcsf9-vicjhm...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "6bb546530b9934e91cdfea75ac08650b309389db73967b7acdd0e3c8a4badc4c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"lfw1dl-vi8q0g-gdo6qc-f0jl4n\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"2\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"lfw1dl-vi8q0g-gdo6qc...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "2e537a6c6e016e9174332ad59d8a85ac5a8e5bc9fe882ea5f1ad3a38d021d75d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"58dwec-dx5od7-6w6ouh-57ut48\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"3\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"58dwec-dx5od7-6w6ouh...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "64962f36852a7a487bb68c1594d0f0e0e4cad0881fa8a8aa1017d44d8a5e3528"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"m92ujq-et0rf3-ajh4ww-wshs17\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"4\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"m92ujq-et0rf3-ajh4ww...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bea519168768bb5f3d9db113cd2c5ec7ec5a4cb66c9be0250c173d26d2815731"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"nvi2tp-5l8xsn-dbenhf-9s9ur5\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"5\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"nvi2tp-5l8xsn-dbenhf...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "8a3cf0628eaf8711f5c213397aae7dcbbef3755d9363514241b5124f3f62f617"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".videoThumbnail"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-csa-c-action=\"mediaBlock-thumbnail...\" data-csa-c-component=\"primaryView\" data-csa-c-element-i...=\"mediaBlock-primaryVi...\" data-csa-c-element-t...=\"navigational\" data-csa-c-posx=\"6\" data-csa-c-type=\"uxElement\" class=\"a-spacing-small item...\" data-csa-c-id=\"y10979-oj2de-mhnk3b-...\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "f6e05d29b067f55f77390413a2f73d1ea5086865bde07223d7967619a787f23a"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"cljcgn-1zu4rp-v2syh4-77n5yy\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFTCKNN\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFTCKNN\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"0\" data-initiallyselect...=\"true\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "90ad64f5d1e7e670a81306efa30398d048c762a810a075231836378781acab97"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-item-id=\"B0DJFSZ2ML\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFSZ2ML\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFSZ2ML\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"1\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "f5af39584d635d58267d86e4b15d3815d145ef05e27d6b0ff0cf564ce646eee3"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-asin=\"B0DJFRYV1B\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFRYV1B\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFRYV1B\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"2\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "81548462f9f79d61fb2e2d19c0837765bc0ace18ee480025c39ea01073aadaf6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-id=\"qxt5bx-9qqt0d-dqb080-bxz0pg\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFTCKNN\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFTCKNN\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"0\" data-initiallyselect...=\"true\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "9405ad9440cec15c73b1fa4cf5f89351854ad6f0293b1faf8ac5d05662dd135f"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-item-id=\"B0DJFTJ6LX\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFTJ6LX\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFTJ6LX\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"1\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bfe641aa3f2427318a9a0cc15adfe5a19894221d0782554aaa03796a1a99b942"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-item-id=\"B0DJFT8HZC\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFT8HZC\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFT8HZC\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"2\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "4fb78939b5da0f70f515d9480aac7d422687aed62ae18ecaab07ff2f66f5911e"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-csa-c-item-id=\"B0DJFRYWK8\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFRYWK8\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFRYWK8\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"3\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bf787e341b02af41316014cb5112c92e54081920ea1090cde6a5564b1eb31203"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "li[data-asin=\"B0DJFSTQHX\"]"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li data-asin=\"B0DJFSTQHX\" data-collapsed-view=\"true\" data-csa-c-content-i...=\"twister-desktop-twis...\" data-csa-c-item-id=\"B0DJFSTQHX\" data-csa-c-slot-id=\"twister-desktop-twis...\" data-csa-c-type=\"item\" data-idxintoggleswat...=\"4\" data-initiallyselect...=\"false\" data-initiallyunavai...=\"false\" ...>",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "32aa4b90982f9410631a3dccdaaf1989af1a214255e574fa2a970a7b47b36d28"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "nested-interactive",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/nested-interactive?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".ssf-background"
+      ],
+      "summary": "Fix any of the following:\\n  Element has focusable descendants",
+      "source": "<div class=\"ssf-background ssf-bg-count\" role=\"button\">",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:38:19.740Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "6c7d377fd7d02ce8a43497700bce6b08bbd78194442d5333f539734eb29125d8"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "no-focusable-content",
+            "data": null,
+            "impact": "serious",
+            "message": "Element has focusable descendants",
+            "relatedNodes": [
+              {
+                "html": "<a href=\"javascript:void(0)\" class=\"ssf-share-trigger\" title=\"Compartilhar\" role=\"button\" aria-label=\"Compartilhar\" aria-haspopup=\"true\" data-share=\"{\"background\":true}\" style=\"height: 24px; width: 24px; background-image: url(\"https://m.media-amazon.com/images/G/01/share-icons/share-std.svg\");\">",
+                "target": [
+                  ".ssf-share-trigger"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 917.703125,
+                    "y": 327.5625,
+                    "width": 24,
+                    "height": 24
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 16322
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/Apple-iPhone-16-128-GB/dp/B0DJFTCKNN?th=1",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Apple iPhone 16 (128 GB) – Branco | Amazon.com.br",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".ssf-share-trigger"
+          ],
+          "source": "<a href=\"javascript:void(0)\" class=\"ssf-share-trigger\" title=\"Compartilhar\" role=\"button\" aria-label=\"Compartilhar\" aria-haspopup=\"true\" data-share=\"{\"background\":true}\" style=\"height: 24px; width: 24px; background-image: url(\"https://m.media-amazon.com/images/G/01/share-icons/share-std.svg\");\">"
+        }
+      ]
+    }
+  ]
+}

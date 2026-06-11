@@ -1,0 +1,1907 @@
+{
+  "url": "https://www.samsung.com/br/",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:52:46.089Z",
+  "testingEndDate": "2026-06-10T01:52:46.089Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 18,
+    "serious": 9,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "aria-required-children",
+      "count": 2,
+      "mode": "automated"
+    },
+    {
+      "name": "aria-required-parent",
+      "count": 16,
+      "mode": "automated"
+    },
+    {
+      "name": "listitem",
+      "count": 9,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:52:46.089Z",
+    "endDate": "2026-06-10T01:52:46.089Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "aria-required-children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--left"
+      ],
+      "summary": "Fix any of the following:\\n  Element has children which are not allowed: li[tabindex]",
+      "source": "<ul class=\"nv00-gnb-v4__l0-menu-list nv00-gnb-v4__l0-menu-list--left\" role=\"menubar\" aria-label=\"main menu\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "88b5a9a3b1858d6a8f5aadd98d2c431812fb5a4f6e9c01487c22e07cec2ca2b6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-children",
+            "data": {
+              "messageKey": "unallowed",
+              "values": "li[tabindex]"
+            },
+            "impact": "critical",
+            "message": "Element has children which are not allowed: li[tabindex]",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(1)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 418.5,
+                    "y": 48,
+                    "width": 59.796875,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(2)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 478.296875,
+                    "y": 48,
+                    "width": 72.8125,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu:nth-child(3)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 551.109375,
+                    "y": 48,
+                    "width": 77.578125,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu:nth-child(4)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 628.6875,
+                    "y": 48,
+                    "width": 148.890625,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu:nth-child(5)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 777.578125,
+                    "y": 48,
+                    "width": 215.34375,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu:nth-child(6)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 992.921875,
+                    "y": 48,
+                    "width": 98.53125,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu:nth-child(7)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1091.453125,
+                    "y": 48,
+                    "width": 100.21875,
+                    "height": 58
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(1)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(2)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu:nth-child(3)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu:nth-child(4)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu:nth-child(5)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu:nth-child(6)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu:nth-child(7)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--right"
+      ],
+      "summary": "Fix any of the following:\\n  Element has children which are not allowed: li[tabindex]",
+      "source": "<ul class=\"nv00-gnb-v4__l0-menu-list nv00-gnb-v4__l0-menu-list--right\" role=\"menubar\" aria-label=\"main menu\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "7ed683f7d689d867676188335e80601f9ce519dd6add83dc889d388b7dad8c17"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-children",
+            "data": {
+              "messageKey": "unallowed",
+              "values": "li[tabindex]"
+            },
+            "impact": "critical",
+            "message": "Element has children which are not allowed: li[tabindex]",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(1)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1459.234375,
+                    "y": 10,
+                    "width": 69.53125,
+                    "height": 30
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<li class=\"nv00-gnb-v4__l0-menu\">",
+                "target": [
+                  ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(2)"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1530.765625,
+                    "y": 10,
+                    "width": 127.734375,
+                    "height": 30
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 6957
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(1)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        },
+        {
+          "selector": [
+            ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(2)"
+          ],
+          "source": "<li class=\"nv00-gnb-v4__l0-menu\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_2_shop\"][href$=\"offer/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_2_shop\" href=\"/br/offer/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "3e60adce7d9935a3b30b732c8b10038317124c32cc5cfb363a92833ab106d1a9"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_2_shop\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_2_shop\" aria-expanded=\"false\" aria-haspopup=\"true\">\\n\t                            <span class=\"hidden\">Shop</span>\\n\t                        </button>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "95b4f3782963c3b16e7ecdf99667afa6d71bdb28bcbc5ac14c997e3b1c7806ff"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_3_mobile\"][data-js-action=\"l0MenuBtn\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_3_mobile\" href=\"/br/smartphones/all-smartphones/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "acd2fd20432ae8c8f46f206e367bf6325dbe86abfd90d05975937b66f680486c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_3_mobile\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_3_mobile\" aria-expanded=\"false\" aria-haspopup=\"true\">\\n                                <span class=\"hidden\">Mobile</span>\\n                            </button>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "14e00f905b053c6134ccb49498f407dd6b81eecb2e71e3318a99e96147afbcbb"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_4_tv and av\"][href$=\"all-tvs/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_4_tv and av\" href=\"/br/tvs/all-tvs/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "0fc5be39cfc26a2ea72b936016e26b270e6024b91056a5ce68e0d6d17546a623"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_4_tv and av\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_4_tv and av\" aria-expanded=\"false\" aria-haspopup=\"true\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "67e575185a3a2a69c933db7c8d47f856bba986ee8c8d25519a3d83e5b1e3e0f5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_5_appliances\"][data-js-action=\"l0MenuBtn\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_5_appliances\" href=\"/br/refrigerators/all-refrigerators/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "caa7a843c51915b23f7da343aebeb8e33059d01cc3cc9c1da6ee4edaf45562d5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_5_appliances\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_5_appliances\" aria-expanded=\"false\" aria-haspopup=\"true\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "cf6352a83f4f62db175b61d4cbaed8643fb906ad02462e2e768e3e43c9085f22"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_6_computing and displays\"][href$=\"all-computers/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_6_computing and displays\" href=\"/br/computers/all-computers/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "68c9c08c0ecd9e74cca043e6c2b4c0528e810dbb149ec74dce2805864b9976f6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_6_computing and displays\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_6_computing and displays\" aria-expanded=\"false\" aria-haspopup=\"true\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "50a070c581805d37565f263a0a254c753a50c0626d7576ccf39b59de6d6e221d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_7_wearables\"][href$=\"all-watches/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_7_wearables\" href=\"/br/watches/all-watches/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "59dda013ca06fcf0bccfd818129fc69d8f3384aeaed728f249970da79d63dc06"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_7_wearables\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_7_wearables\" aria-expanded=\"false\" aria-haspopup=\"true\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "b3d304cc959d81f2f2123e833f8148ad26a4fed6f526819facd1404287862356"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-link[an-la=\"L0_8_accessories\"][href$=\"accessories/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_8_accessories\" href=\"/br/accessories/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "2aff7d1cf16044104a73271fb71371888cbff196eddd4e782102bfc5677df10b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-toggle-btn[an-la=\"L0_8_accessories\"][aria-haspopup=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-toggle-btn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-l0-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_8_accessories\" aria-expanded=\"false\" aria-haspopup=\"true\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "a759810b30c08e4c3bdbc8233321983b98b0c2f2ba232fe775af08fc4486e25d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-btn"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<button class=\"nv00-gnb-v4__l0-menu-btn\" data-js-action=\"l0MenuBtn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-text l1-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_9_support\" aria-expanded=\"false\" aria-haspopup=\"true\">\\n                    Suporte\\n                </button>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "da9b5d81b0e07b7cb9d32d519a0ca28de8a0bd595f8c2524c19f6c8adba5b478"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-required-parent",
+      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-parent?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "a[href$=\"business/\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Required ARIA parents role not present: menu, menubar, group",
+      "source": "<a class=\"nv00-gnb-v4__l0-menu-link\" href=\"/br/business/\" data-js-action=\"l0MenuBtn\" role=\"menuitem\" an-tr=\"nv00_gnb-home-banner-navigation2\" an-ca=\"navigation\" an-ac=\"gnb\" an-la=\"L0_10_for business\" aria-label=\"Para Empresas. Abrir em uma nova janela\" target=\"_blank\">",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "0014dd8aab0eeb58fa0f4a7acda7f0f6c29d6e3e5ad8d25b13d2ae1d9f5b1c2b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "aria-required-parent",
+            "data": [
+              "menu",
+              "menubar",
+              "group"
+            ],
+            "impact": "critical",
+            "message": "Required ARIA parents role not present: menu, menubar, group",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "5484978577a0dd48c0fd02547d4e21bd89fd6134460ed294b6e5e71308ab24fa"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--left > .nv00-gnb-v4__l0-menu:nth-child(2)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "7e76c7462bed82a7cc8819ca83b82cf8c0c803814c8e3319235891f46d2cef0b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu:nth-child(3)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "83ecf464c64044b5434c8d74dacaabfefe0b7aee78bf2be4a7086de0900e494c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu:nth-child(4)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "b85df72f5150046129c3d63d5d4cbd3d8e59ef80b132097d34711425b67306ac"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu:nth-child(5)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "3edbcfdcb39a889a4a343cba029dcbc2dd9ea1a9c00529741def9bdb3ce6aa28"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu:nth-child(6)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "39763b9f39b64c9064692ddf84d70d3fb7ba933f7e851047df6869d6fcea1a5b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu:nth-child(7)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "85c823d8567241a8776f28f79b50134f2b149efc9a92ba8f6067890ce4bfc54c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "5d183f685d181a02e81c967c66c79a37a6b15055818a1c6d14c1d59919491cf3"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "listitem",
+      "description": "Ensure <li> elements are used semantically",
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/listitem?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nv00-gnb-v4__l0-menu-list--right > .nv00-gnb-v4__l0-menu:nth-child(2)"
+      ],
+      "summary": "Fix any of the following:\\n  List item parent element has a role that is not role=\"list\"",
+      "source": "<li class=\"nv00-gnb-v4__l0-menu\">",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:52:46.089Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "38a32d77b3b1184674c712341fdaedafe8d6097e38fa95970a1dea03cb551d3f"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "listitem",
+            "data": {
+              "messageKey": "roleNotValid"
+            },
+            "impact": "serious",
+            "message": "List item parent element has a role that is not role=\"list\"",
+            "relatedNodes": []
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.samsung.com/br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Samsung Brasil | Smartphones & Tablets | TV & Áudio | Eletrodomésticos | Outros",
+      "screenshotURL": null,
+      "relatedNodes": []
+    }
+  ]
+}

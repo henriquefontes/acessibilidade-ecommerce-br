@@ -1,0 +1,4570 @@
+{
+  "url": "https://www.mercadolivre.com.br/",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:06:19.755Z",
+  "testingEndDate": "2026-06-10T01:06:19.755Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 0,
+    "serious": 46,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "aria-hidden-focus",
+      "count": 2,
+      "mode": "automated"
+    },
+    {
+      "name": "color-contrast",
+      "count": 28,
+      "mode": "automated"
+    },
+    {
+      "name": "nested-interactive",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "advanced/text-contrast",
+      "count": 15,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:06:19.755Z",
+    "endDate": "2026-06-10T01:06:19.755Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "aria-hidden-focus",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"4 de 5\"]"
+      ],
+      "summary": "Fix all of the following:\\n  Focusable content should have tabindex=\"-1\" or be removed from the DOM",
+      "source": "<div role=\"group\" class=\"andes-carousel-snapped__slide andes-carousel-snapped__slide--spacing-20\" aria-hidden=\"true\" tabindex=\"-1\" aria-label=\"4 de 5\" style=\"width:calc(33.333333333333336% - 13.333333333333332px)\">",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "246dba3bacb618141641ecd699d030377d4edf90993a407d4f78e0858c8294db"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "focusable-not-tabbable",
+            "data": null,
+            "impact": "serious",
+            "message": "Focusable content should have tabindex=\"-1\" or be removed from the DOM",
+            "relatedNodes": [
+              {
+                "html": "<a href=\"//www.mercadolivre.com.br/assinaturas/universal?origin=ml_home#origin=ml_home\" class=\"partners-subscriptions__slide-link\">",
+                "target": [
+                  "div[aria-label=\"4 de 5\"] > .partners-subscriptions__slide > .partners-subscriptions__slide-link"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1542.46875,
+                    "y": 2138.9375,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 2138.9375,
+                    "width": 1140,
+                    "height": 250
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"4 de 5\"] > .partners-subscriptions__slide > .partners-subscriptions__slide-link"
+          ],
+          "source": "<a href=\"//www.mercadolivre.com.br/assinaturas/universal?origin=ml_home#origin=ml_home\" class=\"partners-subscriptions__slide-link\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "aria-hidden-focus",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"5 de 5\"]"
+      ],
+      "summary": "Fix all of the following:\\n  Focusable content should have tabindex=\"-1\" or be removed from the DOM",
+      "source": "<div role=\"group\" class=\"andes-carousel-snapped__slide andes-carousel-snapped__slide--spacing-20\" aria-hidden=\"true\" tabindex=\"-1\" aria-label=\"5 de 5\" style=\"width:calc(33.333333333333336% - 13.333333333333332px)\">",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "904ca76722e9f79a15dd40f05a886d2bc937123449832eeae8844fb6aab8c0ec"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "focusable-not-tabbable",
+            "data": null,
+            "impact": "serious",
+            "message": "Focusable content should have tabindex=\"-1\" or be removed from the DOM",
+            "relatedNodes": [
+              {
+                "html": "<a href=\"//www.mercadolivre.com.br/assinaturas/globo?origin=ml_home#origin=ml_home\" class=\"partners-subscriptions__slide-link\">",
+                "target": [
+                  "div[aria-label=\"5 de 5\"] > .partners-subscriptions__slide > .partners-subscriptions__slide-link"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1929.125,
+                    "y": 2138.9375,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 2138.9375,
+                    "width": 1140,
+                    "height": 250
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 5\"] > .partners-subscriptions__slide > .partners-subscriptions__slide-link"
+          ],
+          "source": "<a href=\"//www.mercadolivre.com.br/assinaturas/globo?origin=ml_home#origin=ml_home\" class=\"partners-subscriptions__slide-link\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_1fa4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer > .dynamic-access-card-ecosistemic__action"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadolivre.com.br/mais-vendidos#da_id=top_sales&amp;da_position=6&amp;id_origin=/home/dynamic_access&amp;da_sort_algorithm=ranker\" class=\"dynamic-access-card-ecosistemic__action\" tabindex=\"-1\">Ir para Mais vendidos<span class=\"andes-visually-hidden\">Mais vendidos</span></a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "75db98ee76cd2b50a468fe7a5f400014120c1a1b1ff3667455bd03c2aabb17f0"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#e3edfb",
+              "contrastRatio": 3.07,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"dynamic-access-card-ecosistemic-footer\">",
+                "target": [
+                  "#_R_1fa4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1575.46875,
+                    "y": 719,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 362.5,
+                    "y": 460,
+                    "width": 1180,
+                    "height": 300
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"andes-card dynamic-access-card dynamic-access-card-common dynamic-access-card__medium dynamic-access-card-ilustrator andes-card--flat andes-card--primary andes-card--padding-16\" id=\"_R_1fa4j6e_\" data-andes-card=\"true\" data-andes-card-hierarchy=\"primary\">",
+                "target": [
+                  "#_R_1fa4j6e_"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1558.46875,
+                    "y": 460,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 362.5,
+                    "y": 460,
+                    "width": 1180,
+                    "height": 300
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "#_R_1fa4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer"
+          ],
+          "source": "<div class=\"dynamic-access-card-ecosistemic-footer\">"
+        },
+        {
+          "selector": [
+            "#_R_1fa4j6e_"
+          ],
+          "source": "<div class=\"andes-card dynamic-access-card dynamic-access-card-common dynamic-access-card__medium dynamic-access-card-ilustrator andes-card--flat andes-card--primary andes-card--padding-16\" id=\"_R_1fa4j6e_\" data-andes-card=\"true\" data-andes-card-hierarchy=\"primary\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_1ha4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer > .dynamic-access-card-ecosistemic__action"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadolivre.com.br/compra-garantida/#da_id=protected_buy&amp;da_position=7&amp;id_origin=/home/dynamic_access&amp;da_sort_algorithm=ranker\" class=\"dynamic-access-card-ecosistemic__action\" tabindex=\"-1\">Como funciona<span class=\"andes-visually-hidden\">Compra garantida</span></a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "51d93dc35793b1eba1711fdc7ec7f0ea56cfcd5d138c6617125076e46a8df956"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#e3edfb",
+              "contrastRatio": 3.07,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"dynamic-access-card-ecosistemic-footer\">",
+                "target": [
+                  "#_R_1ha4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1774.796875,
+                    "y": 719,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 362.5,
+                    "y": 460,
+                    "width": 1180,
+                    "height": 300
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"andes-card dynamic-access-card dynamic-access-card-common dynamic-access-card__medium dynamic-access-card-ilustrator andes-card--flat andes-card--primary andes-card--padding-16\" id=\"_R_1ha4j6e_\" data-andes-card=\"true\" data-andes-card-hierarchy=\"primary\">",
+                "target": [
+                  "#_R_1ha4j6e_"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1757.796875,
+                    "y": 460,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "clippingRect": {
+                    "x": 362.5,
+                    "y": 460,
+                    "width": 1180,
+                    "height": 300
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "#_R_1ha4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer"
+          ],
+          "source": "<div class=\"dynamic-access-card-ecosistemic-footer\">"
+        },
+        {
+          "selector": [
+            "#_R_1ha4j6e_"
+          ],
+          "source": "<div class=\"andes-card dynamic-access-card dynamic-access-card-common dynamic-access-card__medium dynamic-access-card-ilustrator andes-card--flat andes-card--primary andes-card--padding-16\" id=\"_R_1ha4j6e_\" data-andes-card=\"true\" data-andes-card-hierarchy=\"primary\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"1 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping > span:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span>Frete grátis</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "8b6c20c37cb575f59185b921278cd4efe11453cf0472f1ad03e10aeed37c6b98"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"1 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"1 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"poly-coupons__pill\"><svg class=\"poly-coupons__icon\" width=\"13\" height=\"11\" viewBox=\"0 0 13 11\"><use href=\"#poly_coupon\"></use></svg> Cupom 15% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "cf055b98dc952cb5ceebe7143e693bcf5b592532521d8dc22fde739ed42f081a"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\"><svg class=\"poly-coupons__icon\" width=\"13\" height=\"11\" viewBox=\"0 0 13 11\"><use href=\"#poly_coupon\"></use></svg> Cupom 15% OFF</span>",
+                "target": [
+                  "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 575.828125,
+                    "y": 1159.328125,
+                    "width": 130.0625,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 575.828125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\"><svg class=\"poly-coupons__icon\" width=\"13\" height=\"11\" viewBox=\"0 0 13 11\"><use href=\"#poly_coupon\"></use></svg> Cupom 15% OFF</span>"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping > span:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span>Frete grátis</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "9c759180a79a5a1e5c2d711f1d9cb313d9160119111559448df2627a11f87865"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 575.828125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"poly-coupons__pill\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "d424a5c3cf8bcff817e09f950c64e1f415e1a3cf3076e37b6af2f3f60177560c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlm7b66j6e_ > .andes-money-amount__currency[data-andes-money-amount-currency=\"true\"][aria-hidden=\"true\"] > .andes-money-amount__currency-symbol"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__currency-symbol\">R$</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "d9400ec8e094143e08896cb5e600d5791cebe02fcb7cb9b3f944c5a06510f8ee"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlm7b66j6e_ > .andes-money-amount__fraction[data-andes-money-amount-fraction=\"true\"][aria-hidden=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__fraction\" aria-hidden=\"true\" data-andes-money-amount-fraction=\"true\">20</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "b7f34b6dc1a83e14920b907bc4c8a8399c787edc460aeec2653c6fa789de0b6b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping > span:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span>Frete grátis</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "43cbde185145eff1c3aebc143379bbf220a8a5fcf8c064abcbe078176895525d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 769.15625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"poly-coupons__pill\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "4225fba95b53542d8c897bb43935d0a3914129f636fec8ab43558d383705359a"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlm9b66j6e_ > .andes-money-amount__currency[data-andes-money-amount-currency=\"true\"][aria-hidden=\"true\"] > .andes-money-amount__currency-symbol"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__currency-symbol\">R$</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "16a836c0e87e8540cc2bf5305b2bdde54868b661436dfaaed4c7c0558285ab37"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlm9b66j6e_ > .andes-money-amount__fraction[data-andes-money-amount-fraction=\"true\"][aria-hidden=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__fraction\" aria-hidden=\"true\" data-andes-money-amount-fraction=\"true\">20</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "e2143a5a5e1d4417cc93c823881d72c6e85f95fa110aa899ac3ac5d7fe5ce501"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping > span:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span>Frete grátis</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "983822cdb4c9198f63da549f7354c4771333c12352797b55f59af13101939253"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 962.484375,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__installments"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#00a650\" class=\"poly-price__installments\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "7a277d42a703f6b10470feb366227657af4d3221ec575885338ebe0a59111540"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1155.8125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_9f5mbb66j6e_ > .andes-money-amount__currency[data-andes-money-amount-currency=\"true\"][aria-hidden=\"true\"] > .andes-money-amount__currency-symbol"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__currency-symbol\">R$</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "4e12f16f442b44c74fe494fdab9be68a69cbf0e07e63c32192b2adfb44248aff"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1155.8125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_9f5mbb66j6e_ > .andes-money-amount__fraction[data-andes-money-amount-fraction=\"true\"][aria-hidden=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__fraction\" aria-hidden=\"true\" data-andes-money-amount-fraction=\"true\">31</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bf2be5669e0f4fa828b0fe51ae118fff4edc0323fa2a18a0d27d451b09720309"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1155.8125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_9f5mbb66j6e_ > .andes-money-amount__cents[data-andes-money-amount-cents=\"true\"][aria-hidden=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__cents\" aria-hidden=\"true\" data-andes-money-amount-cents=\"true\">25</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "25c89d04af88de1d6aa0db965b0b1b5acf46ac435d98416bf66d391f70878077"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1155.8125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<div class=\"poly-component__shipping\">Frete grátis<span class=\"poly-shipping__additional_text\">por ser sua primeira compra</span></div>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ad47459812ef363db1a5d1979902bc5ba29ba626693a4028dacd4737a7be171c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1155.8125,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"5 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"poly-coupons__pill\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "486d4dc6df297cddf2e98328c8c1d5eece750beb25f61947333972796b61d122"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlmdb66j6e_ > .andes-money-amount__currency[data-andes-money-amount-currency=\"true\"][aria-hidden=\"true\"] > .andes-money-amount__currency-symbol"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__currency-symbol\">R$</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "ff3f0085aa97522b6e11b5dade268db60cebc3dc0fff45280133ba0830e2d69c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_qtlmdb66j6e_ > .andes-money-amount__fraction[data-andes-money-amount-fraction=\"true\"][aria-hidden=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__fraction\" aria-hidden=\"true\" data-andes-money-amount-fraction=\"true\">20</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "bb998c4262c025e078229a3b1dda617327b98e09802d8ae9473fc2efbf58a2d6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#d9e7fa",
+              "contrastRatio": 2.9,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 2.9 (foreground color: #3483fa, background color: #d9e7fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"poly-coupons__pill\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 1159.328125,
+                    "width": 142.9375,
+                    "height": 20
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__coupons > .poly-coupons__wrapper > .poly-coupons__pill"
+          ],
+          "source": "<span class=\"poly-coupons__pill\">"
+        },
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__shipping > span:nth-child(1)"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span>Frete grátis</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "0feb2e9ce01465a1e7496a2c7d0a808852945426ea8b37d888f151c58cc53d69"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#00a650",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.19,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #00a650, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">",
+                "target": [
+                  "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1349.140625,
+                    "y": 875,
+                    "width": 173.328125,
+                    "height": 376.828125
+                  },
+                  "clippingRect": {
+                    "x": 382.5,
+                    "y": 875,
+                    "width": 1140,
+                    "height": 376.828125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge"
+          ],
+          "source": "<div class=\"poly-card poly-card--grid poly-card--xlarge\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        [
+          "video-simple-banner",
+          ".pill"
+        ]
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19 (foreground color: #ffffff, background color: #00a650, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"pill\" style=\"background-color: #00A650\">\\n                    <!--?lit$474443388$-->grátis\\n                  </span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "25cfe481ce3bd44749426520e52e7566e8511c337b5644833f9eb1018fce5651"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ffffff",
+              "bgColor": "#00a650",
+              "contrastRatio": 3.19,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.19 (foreground color: #ffffff, background color: #00a650, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<span class=\"pill\" style=\"background-color: #00A650\">\\n                    <!--?lit$474443388$-->grátis\\n                  </span>",
+                "target": [
+                  [
+                    "video-simple-banner",
+                    ".pill"
+                  ]
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 394.5,
+                    "y": 1887.9375,
+                    "width": 56.609375,
+                    "height": 25
+                  },
+                  "clippingRect": {
+                    "x": 362.5,
+                    "y": 1677.9375,
+                    "width": 1180,
+                    "height": 355
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            [
+              "video-simple-banner",
+              ".pill"
+            ]
+          ],
+          "source": "<span class=\"pill\" style=\"background-color: #00A650\">\\n                    <!--?lit$474443388$-->grátis\\n                  </span>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#_R_2nagj6e_ > .andes-badge__content"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.63 (foreground color: #ffffff, background color: #3483fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<p class=\"andes-badge__content\" style=\"color:#FFFFFF\">NOVO</p>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "87d0724301e75c7f843bd0ece3ec5ccd12aac514fe15a6c4c35dd386b84d989d"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#ffffff",
+              "bgColor": "#3483fa",
+              "contrastRatio": 3.63,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.63 (foreground color: #ffffff, background color: #3483fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"andes-badge andes-ba...\" id=\"_R_2nagj6e_\" style=\"background-color:#34...\" data-andes-badge=\"true\" data-andes-badge-typ...=\"pill\" data-andes-badge-hie...=\"loud\" data-andes-badge-siz...=\"large\">",
+                "target": [
+                  "#_R_2nagj6e_"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1471.859375,
+                    "y": 2138.9375,
+                    "width": 50.609375,
+                    "height": 24
+                  },
+                  "clippingRect": {
+                    "x": 1155.8125,
+                    "y": 2138.9375,
+                    "width": 366.65625,
+                    "height": 250
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "#_R_2nagj6e_"
+          ],
+          "source": "<div class=\"andes-badge andes-ba...\" id=\"_R_2nagj6e_\" style=\"background-color:#34...\" data-andes-badge=\"true\" data-andes-badge-typ...=\"pill\" data-andes-badge-hie...=\"loud\" data-andes-badge-siz...=\"large\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".wrapper > .section-header > a"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.63 (foreground color: #3483fa, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://home.mercadolivre.com.br/categories\">Mostrar todas as categorias</a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "b990bcb378691c2869cbe0f2b19b4409eeaf9d78b7ea99f3cfd0029ae45a7655"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.63,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.63 (foreground color: #3483fa, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div class=\"section-header\"><h2>Categorias</h2><a href=\"https://home.mercadolivre.com.br/categories\">Mostrar todas as categorias</a></div>",
+                "target": [
+                  ".wrapper > .section-header"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 370.5,
+                    "y": 2450.9375,
+                    "width": 1139,
+                    "height": 44
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 100,
+                    "width": 1905,
+                    "height": 3444.328125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".wrapper > .section-header"
+          ],
+          "source": "<div class=\"section-header\"><h2>Categorias</h2><a href=\"https://home.mercadolivre.com.br/categories\">Mostrar todas as categorias</a></div>"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".cookie-consent-banner-opt-out__more-info"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.63 (foreground color: #3483fa, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<a rel=\"noopener noreferrer nofollow\" target=\"_blank\" data-testid=\"link:more-info\" href=\"https://www.mercadolivre.com.br/privacidade#tech-and-cookies\" class=\"cookie-consent-banner-opt-out__more-info\">Central de privacidade.</a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "e198f136038b04b43440bd057d606627ec0da754d675c2d8615bf457ed269082"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#ffffff",
+              "contrastRatio": 3.63,
+              "fontSize": "9.8pt (13px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.63 (foreground color: #3483fa, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">",
+                "target": [
+                  ".cookie-consent-banner-opt-out"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 824,
+                    "width": 1905,
+                    "height": 65
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 4026
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".cookie-consent-banner-opt-out"
+          ],
+          "source": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".cookie-consent-banner-opt-out__action--primary"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<button type=\"button\" data-testid=\"action:understood-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--primary cookie-consent-banner-opt-out__action--key-accept\">Aceitar cookies</button>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "e514cd9dc16779e8a35dc702f5230f51a44fbdf099fb2908faadea9d16708e77"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#e3edfb",
+              "contrastRatio": 3.07,
+              "fontSize": "9.8pt (13px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<button type=\"button\" data-testid=\"action:understood-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--primary cookie-consent-banner-opt-out__action--key-accept\">Aceitar cookies</button>",
+                "target": [
+                  ".cookie-consent-banner-opt-out__action--primary"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1281.453125,
+                    "y": 840,
+                    "width": 117.265625,
+                    "height": 33
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 4026
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">",
+                "target": [
+                  ".cookie-consent-banner-opt-out"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 824,
+                    "width": 1905,
+                    "height": 65
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 4026
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".cookie-consent-banner-opt-out__action--primary"
+          ],
+          "source": "<button type=\"button\" data-testid=\"action:understood-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--primary cookie-consent-banner-opt-out__action--key-accept\">Aceitar cookies</button>"
+        },
+        {
+          "selector": [
+            ".cookie-consent-banner-opt-out"
+          ],
+          "source": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "color-contrast",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".cookie-consent-banner-opt-out__action--key-customize"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+      "source": "<button type=\"button\" data-testid=\"action:customize-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--key-customize\">Configurar cookies</button>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "db97b295121d40230a6647b35d7bd95e91b65840b96c6f9eaf2b98b9ae6f8ec3"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#3483fa",
+              "bgColor": "#e3edfb",
+              "contrastRatio": 3.07,
+              "fontSize": "9.8pt (13px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 3.07 (foreground color: #3483fa, background color: #e3edfb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "relatedNodes": [
+              {
+                "html": "<button type=\"button\" data-testid=\"action:customize-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--key-customize\">Configurar cookies</button>",
+                "target": [
+                  ".cookie-consent-banner-opt-out__action--key-customize"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1406.71875,
+                    "y": 840,
+                    "width": 137.78125,
+                    "height": 33
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 4026
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              },
+              {
+                "html": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">",
+                "target": [
+                  ".cookie-consent-banner-opt-out"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 0,
+                    "y": 824,
+                    "width": 1905,
+                    "height": 65
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 4026
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".cookie-consent-banner-opt-out__action--key-customize"
+          ],
+          "source": "<button type=\"button\" data-testid=\"action:customize-button\" class=\"cookie-consent-banner-opt-out__action cookie-consent-banner-opt-out__action--key-customize\">Configurar cookies</button>"
+        },
+        {
+          "selector": [
+            ".cookie-consent-banner-opt-out"
+          ],
+          "source": "<div role=\"region\" class=\"cookie-consent-banner-opt-out andes-snackbar-fixed-element\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "nested-interactive",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/nested-interactive?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".loyalty-widget-v2__header--right-section"
+      ],
+      "summary": "Fix any of the following:\\n  Element has focusable descendants",
+      "source": "<div class=\"loyalty-widget-v2__header--right-section\" role=\"button\" style=\"--color-text-button-widget-v2:#FFFFFF;--background-button-widget-v2:#3483fa\">",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "47ed9704d8ca580bc0432dc781336bedd3f5d8fd4d8f1cf9a77a713cbb3ac5f6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "no-focusable-content",
+            "data": null,
+            "impact": "serious",
+            "message": "Element has focusable descendants",
+            "relatedNodes": [
+              {
+                "html": "<a href=\"//www.mercadolivre.c...\" class=\"andes-button loyalty...\" id=\"_R_i8j6e_\" data-andes-button=\"true\" data-andes-button-hi...=\"loud\" data-andes-button-si...=\"medium\">",
+                "target": [
+                  "#_R_i8j6e_"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 1331.78125,
+                    "y": 1329.828125,
+                    "width": 190.71875,
+                    "height": 32
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 100,
+                    "width": 1905,
+                    "height": 3444.328125
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            "#_R_i8j6e_"
+          ],
+          "source": "<a href=\"//www.mercadolivre.c...\" class=\"andes-button loyalty...\" id=\"_R_i8j6e_\" data-andes-button=\"true\" data-andes-button-hi...=\"loud\" data-andes-button-si...=\"medium\">"
+        }
+      ]
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_13a4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer > .dynamic-access-card-ecosistemic__action"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadolivre.com.br/ofertas/frete-gratis#da_id=free_shipping_new_buyer&amp;da_position=0&amp;id_origin=/home/dynamic_access&amp;da_sort_algorithm=ranker\" class=\"dynamic-access-card-ecosistemic__action\">Mostrar produtos<span class=\"andes-visually-hidden\">Frete grátis</span></a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "97d48585cd8806010c4e3b5a65bf3b2663783a39cd015b8786018646e4fcde28",
+        "591c6f950022522db3ec8cace1d33c660db7e00737a4fb6ad3ca9ea0c84040c6"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.07,
+              "contrastMax": 3.07,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#e3edfb",
+              "bgColorLight": "#e3edfb",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "span[data-andes-money-amount-discount=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #00a650, background color: #ffffff, font size: 12px, font weight: 400). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-money-amount__discount\" style=\"font-size:12px\" data-andes-money-amount-discount=\"true\">39% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "712088b51612b6544a4971f6c6514ddcc866dd464f6a7a48294b843f0ca13f13",
+        "df0017bee29dcc8a618a395669031d131ba4c7599431de5ca3c4854795f49e07"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 400,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#00a650",
+              "textColorLight": "#00a650",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #00a650, background color: #ffffff, font size: 12px, font weight: 400). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        ".font-color--GREEN"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #00a650, background color: #ffffff, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"font-color--GREEN font-size--XSMALL font-family--SEMIBOLD ui-styled-label-formated\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "d1ce96bd78f26e59031e89695b3957f39399c65666fa34050e283ee00e57fe05",
+        "7aa3193e67369cd68d5de6f7fb72c6c3f32c40b504cba0129cc3ff843048099b"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#00a650",
+              "textColorLight": "#00a650",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #00a650, background color: #ffffff, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_17a4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer > .dynamic-access-card-ecosistemic__action"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadolibre.com/jms/mlb/lgz/msl/login?site_id=MLB#da_id=registration&da_position=2&id_origin=/home/dynamic_access&da_sort_algorithm=ranker\" class=\"dynamic-access-card-ecosistemic__action\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "96e4c6928791e5cdedf7a86c6bf9d74fb8bf642ac984023776abafc69c80519c",
+        "bd0f0829df78b831e68e7167c2e0f89b0e34d9a7832ae34b774d1db20d34cb30"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.07,
+              "contrastMax": 3.07,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#e3edfb",
+              "bgColorLight": "#e3edfb",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_j9a4j6e_ > .andes-button__content[data-andes-button-content=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-button__content\" data-andes-button-content=\"true\">Informar localização<span class=\"andes-visually-hidden\">Insira sua localização</span></span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "c71c7930be740a7674b8f5f3e6e38b27e3240f97d5d55800b6328e316a39d725",
+        "eed283b88c374f5e94fa58283fcf10cc9c9963a941fbe64e149a1888adfc2b7c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.07,
+              "contrastMax": 3.07,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#e3edfb",
+              "bgColorLight": "#e3edfb",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_1jba4j6e_ > .andes-button__content[data-andes-button-content=\"true\"]"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"andes-button__content\" data-andes-button-content=\"true\">Mostrar meios<span class=\"andes-visually-hidden\">Meios de pagamento</span></span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "3b27d9f7fa0f8208f2adcb909a4c713e4aedf8da7e587ea7e99f28f572ea26f7",
+        "489dcbb28dcaeff7812b7acbd149ead0e009231eb7da2d37f6f11336ed1dec7c"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.07,
+              "contrastMax": 3.07,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#e3edfb",
+              "bgColorLight": "#e3edfb",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_1da4j6e_ > .dynamic-access-card-ecosistemic > .dynamic-access-card-ecosistemic-footer > .dynamic-access-card-ecosistemic__action"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadol...\" class=\"dynamic-access-card-...\">",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "eebfc404fc789e50c8ae2f346ee2513e49e66da396a059f8248c3920367d25a7",
+        "86dec8f3c0cb859c8bb88ef12b06173daace62caf9cb181b7b791c0c2c46829e"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 12,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.07,
+              "contrastMax": 3.07,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#e3edfb",
+              "bgColorLight": "#e3edfb",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.07:1 (text color: #3483fa, background color: #e3edfb, font size: 12px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"1 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__current > .poly-price__disc_label--pill.poly-price__disc_label.andes-money-amount__discount"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#FFFFFF;background-color:#00A650\" class=\"poly-price__disc_label andes-money-amount__discount poly-price__disc_label--pill\">28% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "a299ed8f5f3f88c9143e0f7427d6d0138e64d4d9e6dfe40fed42b4a67974a771",
+        "d5fd9200a67f622533c0f0f7704722d1b2268ba724521748c599432b68665c7a"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#00a650",
+              "bgColorLight": "#00a650",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"2 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__current > .poly-price__disc_label--pill.poly-price__disc_label.andes-money-amount__discount"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#FFFFFF;background-color:#00A650\" class=\"poly-price__disc_label andes-money-amount__discount poly-price__disc_label--pill\">11% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "64ca34a17255077dfb1193057ed7b6d2655a073570dadce2fc49603c93b60d8d",
+        "32d24d2ba8d4409ca870c90b1546db939b5214b3f84fab2ef5b4cacb7c4288a5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#00a650",
+              "bgColorLight": "#00a650",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"3 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__current > .poly-price__disc_label--pill.poly-price__disc_label.andes-money-amount__discount"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#FFFFFF;background-color:#00A650\" class=\"poly-price__disc_label andes-money-amount__discount poly-price__disc_label--pill\">56% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "5c015cbecfc485d2b430f2c27676dd2995c4e0a7fad3264d8d87781358e67b39",
+        "8fdfdc3f27d18d4b23d133644f82513793b616ead00ce9a619ae589fe5a13c78"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#00a650",
+              "bgColorLight": "#00a650",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"4 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__current > .poly-price__disc_label--pill.poly-price__disc_label.andes-money-amount__discount"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#FFFFFF;background-color:#00A650\" class=\"poly-price__disc_label andes-money-amount__discount poly-price__disc_label--pill\">52% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "71fd9ee8b17f754131a0883207e5514d251e4d42e8f2d1725a16ad98905119e0",
+        "3b0b086b526c6e9b4c7b456fce0b674967a18830cccb72f54096061915e25b69"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#00a650",
+              "bgColorLight": "#00a650",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"6 de 24\"] > .poly-card.poly-card--grid.poly-card--xlarge > .poly-card__content > .poly-component__price > .poly-price__current > .poly-price__disc_label--pill.poly-price__disc_label.andes-money-amount__discount"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span style=\"color:#FFFFFF;background-color:#00A650\" class=\"poly-price__disc_label andes-money-amount__discount poly-price__disc_label--pill\">34% OFF</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "f6710cc7b7a87118c0cccab2efc37a6a6fceb42cb295cbd9e2ecc32ccaa0f44f",
+        "483bab35306cd5c297d310f6013cbccf68c4fd316f216e71d9a9753d4a304888"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.19,
+              "contrastMax": 3.19,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#00a650",
+              "bgColorLight": "#00a650",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.19:1 (text color: #ffffff, background color: #00a650, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "#_R_i8j6e_ > .andes-button__content[data-andes-button-content=\"true\"] > span"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.63:1 (text color: #ffffff, background color: #3483fa, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span>Assinar a partir de R$&nbsp;9,90</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "8b50553cf8bb7958137ed651cfd22388bc6e17bc74cba7714bd99c2755f227e9",
+        "09563d2c164bb42148f4811b747111d8645ad101f8daddc05bfb31f8dd784a67"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.63,
+              "contrastMax": 3.63,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#3483fa",
+              "bgColorLight": "#3483fa",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.63:1 (text color: #ffffff, background color: #3483fa, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        "div[aria-label=\"1 de 5\"] > .partners-subscriptions__slide > .partners-subscriptions__slide-link > .partners-subscriptions__slide-logo-text > .partners-subscriptions__slide-texts > .partners-subscriptions__slide-texts-line--benefit.partners-subscriptions__slide-texts-line"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast between 1.47:1 and 2.56:1 (text color: #ffffff, background colors: #8ca6ae / #cbd7db, font size: 22px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<span class=\"partners-subscriptions__slide-texts-line partners-subscriptions__slide-texts-line--benefit\">Incluído com o Meli+&nbsp;Total</span>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "92943a07a27e56767859902dea55dd0128ea7f474a1d4a75d797bbfdc5d636df",
+        "b0f4698cd15f4743554cb4c3060f7c6a8399e96c90237707945d931468ad4397"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 22,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 1.47,
+              "contrastMax": 2.56,
+              "textColorDark": "#ffffff",
+              "textColorLight": "#ffffff",
+              "bgColorDark": "#8ca6ae",
+              "bgColorLight": "#cbd7db",
+              "messageKey": "singleFgMultiBg"
+            },
+            "message": "Element has insufficient color contrast between 1.47:1 and 2.56:1 (text color: #ffffff, background colors: #8ca6ae / #cbd7db, font size: 22px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "advanced/text-contrast",
+      "description": "Ensures the contrast between foreground and background colors meets WCAG 2 AA contrast ratio thresholds",
+      "help": "Text must have sufficient color contrast",
+      "helpUrl": "https://docs.deque.com/advanced-rules/1/en/advanced/text-contrast",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": true,
+      "selector": [
+        ".view-history"
+      ],
+      "summary": "Fix any of the following:\\n  Element has insufficient color contrast of 3.63:1 (text color: #3483fa, background color: #ffffff, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+      "source": "<a href=\"https://www.mercadolivre.com.br/gz/home/navigation#c_id=/home/navigation-history&amp;c_uid=6a36279a-3e98-474f-b7a2-4168f74fc94f\" class=\"view-history\">Ir para meu histórico de navegação</a>",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAAv4",
+        "RGAA-3.2.1",
+        "ACT",
+        "advanced",
+        "non-deterministic"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:06:19.755Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "1ea403dac06bd09baab56a961028daedffa305e509095ad40b1b8233f29c24d8",
+        "2953a31df0f701222af47a81c1a1569de388c7dc38241cae2b5e30a5060972a5"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "advanced/text-contrast",
+            "data": {
+              "fontSize": 14,
+              "fontWeight": 600,
+              "contrastRequirement": 4.5,
+              "contrastMin": 3.63,
+              "contrastMax": 3.63,
+              "textColorDark": "#3483fa",
+              "textColorLight": "#3483fa",
+              "bgColorDark": "#ffffff",
+              "bgColorLight": "#ffffff",
+              "messageKey": "singleFgBg"
+            },
+            "message": "Element has insufficient color contrast of 3.63:1 (text color: #3483fa, background color: #ffffff, font size: 14px, font weight: 600). Expected contrast ratio of 4.5:1",
+            "impact": "serious"
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.mercadolivre.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Mercado Livre Brasil - Frete Grátis no mesmo dia",
+      "screenshotURL": null,
+      "relatedNodes": []
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "url": "https://www.amazon.com.br/",
+  "extensionVersion": "4.130.0",
+  "axeVersion": "4.11.4",
+  "standard": "WCAG 2.1 AA",
+  "testingStartDate": "2026-06-10T01:29:21.218Z",
+  "testingEndDate": "2026-06-10T01:29:21.218Z",
+  "bestPracticesEnabled": false,
+  "experimentalEnabled": false,
+  "issueSummary": {
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0,
+    "bestPractices": 0,
+    "needsReview": 0
+  },
+  "remainingTestingSummary": {
+    "run": false
+  },
+  "igtSummary": [],
+  "failedRules": [
+    {
+      "name": "aria-allowed-attr",
+      "count": 1,
+      "mode": "automated"
+    },
+    {
+      "name": "link-in-text-block",
+      "count": 1,
+      "mode": "automated"
+    }
+  ],
+  "needsReview": [],
+  "source": {
+    "productName": "axe-devtools-html",
+    "productVersion": "4.130.0",
+    "productComponentName": "extension-chrome"
+  },
+  "testDetails": {
+    "testId": "",
+    "testName": "",
+    "axeVersion": "4.11.4",
+    "engine": "axe-core",
+    "standard": "WCAG 2.1 AA",
+    "createdBy": "anonimo@example.org",
+    "startDate": "2026-06-10T01:29:21.218Z",
+    "endDate": "2026-06-10T01:29:21.218Z",
+    "bestPracticesEnabled": false,
+    "experimentalEnabled": false,
+    "integrationTestId": null
+  },
+  "allIssues": [
+    {
+      "issueId": null,
+      "ruleId": "aria-allowed-attr",
+      "description": "Ensure an element's role supports its ARIA attributes",
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-allowed-attr?application=AxeChrome",
+      "impact": "critical",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        "#twotabsearchtextbox"
+      ],
+      "summary": "Fix all of the following:\\n  ARIA attribute is not allowed: aria-expanded=\"false\"",
+      "source": "<input type=\"text\" id=\"twotabsearchtextbox\" value=\"\" name=\"field-keywords\" autocomplete=\"off\" placeholder=\"Pesquisar Amazon.com...\" class=\"nav-input nav-progre...\" dir=\"auto\" tabindex=\"0\" aria-label=\"Pesquisar Amazon.com...\" role=\"searchbox\" aria-autocomplete=\"list\" aria-expanded=\"false\" ...>",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:29:21.218Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "347e1a63efb12aa5dff9e61938b11babc9e70b5a26ffceab62d9bf20019800f7"
+      ],
+      "remediation": {
+        "any": [],
+        "all": [
+          {
+            "id": "aria-allowed-attr",
+            "data": [
+              "aria-expanded=\"false\""
+            ],
+            "impact": "critical",
+            "message": "ARIA attribute is not allowed: aria-expanded=\"false\"",
+            "relatedNodes": []
+          }
+        ],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Amazon.com.br | Tudo pra você, de A a Z.",
+      "screenshotURL": null,
+      "relatedNodes": []
+    },
+    {
+      "issueId": null,
+      "ruleId": "link-in-text-block",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-in-text-block?application=AxeChrome",
+      "impact": "serious",
+      "needsReview": false,
+      "isManual": false,
+      "isAdvanced": false,
+      "selector": [
+        ".nav_first.nav_last > .nav_a"
+      ],
+      "summary": "Fix any of the following:\\n  The link has insufficient color contrast of 2.09:1 with the surrounding text. (Minimum contrast is 3:1, link text: #dddddd, surrounding text: #999999)\\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+      "source": "<a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "igt": "",
+      "shareURL": null,
+      "createdAt": "2026-06-10T01:29:21.218Z",
+      "isExperimental": false,
+      "foundBy": "anonimo@example.org",
+      "integrationUrl": null,
+      "isIgnored": false,
+      "ignoreReason": null,
+      "ignoreNotes": null,
+      "fingerprints": [
+        "133452821b30858ccacc8550ba90d3d75df251584790f018d12e1606b521c508"
+      ],
+      "remediation": {
+        "any": [
+          {
+            "id": "link-in-text-block",
+            "data": {
+              "messageKey": "fgContrast",
+              "contrastRatio": 2.09,
+              "requiredContrastRatio": 3,
+              "nodeColor": "#dddddd",
+              "parentColor": "#999999"
+            },
+            "impact": "serious",
+            "message": "The link has insufficient color contrast of 2.09:1 with the surrounding text. (Minimum contrast is 3:1, link text: #dddddd, surrounding text: #999999)",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>",
+                "target": [
+                  ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 614.453125,
+                    "y": 5490.96875,
+                    "width": 694.09375,
+                    "height": 18
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 5597
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "link-in-text-block-style",
+            "data": null,
+            "impact": "serious",
+            "message": "The link has no styling (such as underline) to distinguish it from the surrounding text",
+            "relatedNodes": [
+              {
+                "html": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>",
+                "target": [
+                  ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+                ],
+                "advanced": {
+                  "visibleBoundingRect": {
+                    "x": 614.453125,
+                    "y": 5490.96875,
+                    "width": 694.09375,
+                    "height": 18
+                  },
+                  "clippingRect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1920,
+                    "height": 5597
+                  },
+                  "windowCoordinate": {
+                    "x": 0,
+                    "y": 0
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "all": [],
+        "none": []
+      },
+      "testUrl": "https://www.amazon.com.br/",
+      "axeVersion": "4.11.4",
+      "testPageTitle": "Amazon.com.br | Tudo pra você, de A a Z.",
+      "screenshotURL": null,
+      "relatedNodes": [
+        {
+          "selector": [
+            ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+          ],
+          "source": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>"
+        },
+        {
+          "selector": [
+            ".navFooterCopyright.navFooterLinkLine.navFooterPadItemLine:nth-child(7) > ul > .nav_first.nav_last"
+          ],
+          "source": "<li class=\"nav_first nav_last\">Av. Juscelino Kubitschek, 2041, Torre E, 18° andar - São Paulo CEP: 04543-011| <a href=\"https://www.amazon.com.br/gp/help/customer/contact-us?ref=footer_gw_m_b_cu\" class=\"nav_a\">Fale conosco</a>| ajuda-amazon@amazon.com.br</li>"
+        }
+      ]
+    }
+  ]
+}
